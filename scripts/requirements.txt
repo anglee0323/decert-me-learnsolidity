@@ -16,7 +16,7 @@ langchain-core==0.3.66
 langchain-text-splitters==0.3.8
 langsmith==0.4.4
 openai==1.93.0
-orjson==3.10.18
+orjson==3.13.0
 packaging==24.2
 pydantic==2.11.7
 pydantic_core==2.33.2
